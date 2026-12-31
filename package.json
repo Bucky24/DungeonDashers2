@@ -21,7 +21,7 @@
         "webpack": "5.104.1",
         "webpack-cli": "5.1.4",
         "webpack-dev-server": "5.2.6",
-        "ws": "8.21.0"
+        "ws": "8.23.4"
     },
     "dependencies": {
         "@bucky24/react-canvas": "3.1.4",
